@@ -123,8 +123,11 @@ written for this extension and are not from nSEA.
 
 This project is for educational purposes (especially about software-protection
 mechanisms) and must not be used without permission. No guarantee is given and
-the authors are not responsible for any usage of this tool. Use paid,
-human-supervised exams whenever possible.
+the authors are not responsible for any usage of this tool.
+
+Well, any online exam has a loophole somewhere — if you actually want a secure
+assessment, go paper-based at a supervised physical test site, not online. Use
+paid, human-supervised exams whenever possible.
 
 ## License
 
