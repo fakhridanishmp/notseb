@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>notSEB Password</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; }
+    h1 { font-size: 16px; margin: 0 0 12px; }
+    p { font-size: 12px; color: #444; word-break: break-all; }
+    input { width: 100%; padding: 8px; box-sizing: border-box; margin: 8px 0; }
+    button { padding: 8px 12px; }
+    .row { display: flex; gap: 8px; justify-content: flex-end; }
+  </style>
+</head>
+<body>
+  <h1>Encrypted SEB config</h1>
+  <p id="source"></p>
+  <label>Password
+    <input id="password" type="password" autofocus />
+  </label>
+  <div class="row">
+    <button id="cancel">Cancel</button>
+    <button id="ok">OK</button>
+  </div>
+  <script src="prompt.js"></script>
+</body>
+</html>

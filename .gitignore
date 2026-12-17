@@ -1,0 +1,22 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Exam configs and other secrets — never commit these
+*.seb
+*.p12
+*.key
+*.pem
+
+# Packaging / build artifacts
+web-ext-artifacts/
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log
+npm-debug.log*

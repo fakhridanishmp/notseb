@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>notSEB Error</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; max-width: 800px; }
+    h1 { font-size: 20px; }
+    pre { background: #f6f6f6; padding: 12px; overflow: auto; white-space: pre-wrap; }
+    .muted { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>notSEB could not process SEB config</h1>
+  <p class="muted">The extension only supports CK/PLND/PSWD. It cannot solve BEK/ABEK/ASK/SEK.</p>
+  <h2>Source</h2>
+  <pre id="source"></pre>
+  <h2>Error</h2>
+  <pre id="message"></pre>
+  <script>
+    const params = new URLSearchParams(location.search);
+    document.getElementById('source').textContent = params.get('source') || '';
+    document.getElementById('message').textContent = params.get('message') || '';
+  </script>
+</body>
+</html>
